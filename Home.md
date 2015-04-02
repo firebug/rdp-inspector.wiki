@@ -1,4 +1,4 @@
-RDP Inspector is a Firefox extension that allows intercepting [Remote Debugging Protocol](https://developer.mozilla.org/en-US/docs/Tools/Remote_Debugging) (RDP) and show all data sent or received.
+RDP Inspector is a Firefox extension that intercepts [Remote Debugging Protocol](https://developer.mozilla.org/en-US/docs/Tools/Remote_Debugging) (RDP) and shows all data sent or received.
 
 * The minimum required browser version is **Firefox 38**
 
