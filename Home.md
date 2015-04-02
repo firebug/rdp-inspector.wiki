@@ -18,4 +18,4 @@ Clicking the button opens RDP Inspector console window.
 
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/inspector-console.png)
 
-Are you missing a feature? Create a [report](https://github.com/firebug/rdp-inspector/issues)
+Are you missing a feature? Create [a report](https://github.com/firebug/rdp-inspector/issues)
