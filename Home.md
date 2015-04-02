@@ -2,12 +2,20 @@ RDP Inspector is a Firefox extension that allows intercepting [Remote Debugging 
 
 * The minimum required browser version is **Firefox 38**
 
-[Install](https://addons.mozilla.org/cs/firefox/addon/pixel-perfect/) latest Pixel Perfect 2.0
+[Install](https://github.com/firebug/rdp-inspector/releases) latest RDP Inspector (beta)
 
 # Features
 * Displaying RDP packets sent/received
 * Inspection of RDP packet properties
+* Sending test packet (in-progress)
 
 # Start with RDP Inspector
 You should see a new RDP Inspector button at the top-right corner of your browser window after installation.
 
+![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/start-button.png)
+
+Clicking the button opens RDP Inspector console window.
+
+![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/inspector-console.png)
+
+Are you missing a feature? Create a [report](https://github.com/firebug/rdp-inspector/issues)
