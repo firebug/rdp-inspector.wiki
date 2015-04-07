@@ -14,7 +14,7 @@ RDP Inspector is a Firefox extension that intercepts [Remote Debugging Protocol]
 * Inspecting Existing Actors (in-progress)
 
 ## Start with RDP Inspector
-You should see a new RDP Inspector button at the top-right corner of your browser window after installation (the final icon is under construction).
+You should see a new **RDP Inspector button** at the top-right corner of your browser window after installation (the final icon is under construction).
 
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/start-button.png)
 
