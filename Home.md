@@ -29,7 +29,7 @@ The list of packets can be easily filtered by typing into a search box located a
 
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/packet-filter.png)
 
-The screenshots above shows how to search for "listTabs" packets.
+The screenshots above shows how to filter the list to see only "listTabs" packets.
 
 ## Get Summary Data
 RDP Inspector allows to get summary data at any time. Pressing the **Summary** button in the toolbar appends summary separator at the end of the list.
