@@ -7,10 +7,10 @@ RDP Inspector is a Firefox extension that intercepts [Remote Debugging Protocol]
 # Features
 * Displaying RDP packets sent/received
 * Inspection of RDP packet properties
-* Sending test packet
-* Get Summary Data
 * Filtering Displayed Packets
-* Search in packet list
+* Get Summary Data
+* Search In Packet List
+* Sending Test Packet
 
 # Start with RDP Inspector
 You should see a new RDP Inspector button at the top-right corner of your browser window after installation (the final icon is under construction).
@@ -36,3 +36,8 @@ RDP Inspector allows to get summary data at any time. Pressing the **Summary** b
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/summary.png)
 
 The screenshot above shows that 17 packets have been sent to the debugger server (total size 14,50 KB) and 20 packets have been received (total size 13,77 KB).
+
+# Search In Packet List
+Search in the packet list is also supported. Pressing the **Find** button in the toolbar opens standard browser search bar. See the following screenshot:
+
+![](https://github.com/firebug/rdp-inspector/blob/master/docs/images/search.png)
