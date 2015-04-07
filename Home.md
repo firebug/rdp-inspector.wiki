@@ -21,3 +21,10 @@ Clicking the button opens RDP Inspector console window.
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/inspector-console.png)
 
 Are you missing a feature? Create [a report](https://github.com/firebug/rdp-inspector/issues)
+
+# Filtering Displayed Packets
+The list of packets can be easily filtered by typing into a search box located at the top right corner of the console window.
+
+![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/packet-filter.png)
+
+The screenshots above shows how to search for "listTabs" packets.
