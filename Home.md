@@ -24,6 +24,11 @@ Clicking the button opens RDP Inspector console window.
 
 Are you missing a feature? Create [a report](https://github.com/firebug/rdp-inspector/issues)
 
+## Packet Details Inspection
+RDP Inspector shows also all packet properties as an expandable tree. There are two ways how to inspect packet details. Either select a packet in the list and see it in the **Packet Details** side panel or show packet details inline using an existing option.
+
+![](https://github.com/firebug/rdp-inspector/blob/master/docs/images/packet-details.png)
+
 ## Filtering Displayed Packets
 The list of packets can be easily filtered by typing into a search box located at the top right corner of the console window.
 
