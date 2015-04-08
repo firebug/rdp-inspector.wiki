@@ -49,4 +49,18 @@ Search in the packet list is also supported. Pressing the **Find** button in the
 ![](https://github.com/firebug/rdp-inspector/blob/master/docs/images/search.png)
 
 ## Sending Test Packet
-This feature allows sending a custom packet to the debugger server. 
+This feature allows sending a custom packet to the debugger server. All you need to do is selecting the **Send Packet** side panel create packet properties and press the **Send** button.
+
+In order to create a new packet property click on 'New...' (yellow) line at the top of the panel and type its name.
+
+![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/send-packet1.png)
+
+As soon as you press the _Enter_ key the property is inserted at the end of the list.
+
+![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/send-packet2.png)
+
+The default value is set to _undefined_ and you can change it by clicking at the value text. Strings need to be inserted with commas and new objects (JSON packet sub tree) can be crated by typing <pre>{}</pre> into the value input box.
+
+![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/send-packet3.png)
+
+
