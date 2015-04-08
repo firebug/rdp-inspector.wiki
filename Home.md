@@ -13,6 +13,7 @@ RDP Inspector is a Firefox extension that intercepts [Remote Debugging Protocol]
 * Sending Test Packet
 * Registered Actors Inspection (in-progress)
 
+Are you missing a feature? Create [a report](https://github.com/firebug/rdp-inspector/issues)
 
 ## Start with RDP Inspector
 You should see a new **RDP Inspector button** at the top-right corner of your browser window after installation (the final icon is under construction).
@@ -22,8 +23,6 @@ You should see a new **RDP Inspector button** at the top-right corner of your br
 Clicking the button opens RDP Inspector console window.
 
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/inspector-console.png)
-
-Are you missing a feature? Create [a report](https://github.com/firebug/rdp-inspector/issues)
 
 ## Packet Details Inspection
 RDP Inspector shows also all packet properties as an expandable tree. There are two ways how to inspect packet details. Either select a packet in the list and see it in the **Packet Details** side panel or show packet details inline using an existing option.
