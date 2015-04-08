@@ -5,7 +5,7 @@ RDP Inspector is a Firefox extension that intercepts [Remote Debugging Protocol]
 [Install](https://github.com/firebug/rdp-inspector/releases) latest RDP Inspector (beta)
 
 # Features
-* Displaying RDP Packets sent/received
+* Displaying RDP Packets
 * Packet Details Inspection
 * Filtering Displayed Packets
 * Get Summary Data
