@@ -59,7 +59,7 @@ As soon as you press the _Enter_ key the property is inserted at the end of the 
 
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/send-packet2.png)
 
-The default value is set to _undefined_ and you can change it by clicking at the value text. Strings need to be inserted with commas and new objects (JSON packet sub tree) can be crated by typing <pre>{}</pre> into the value input box.
+The default value is set to _undefined_ and you can change it by clicking at the value text. Strings need to be inserted with commas and new objects (JSON packet sub tree) can be crated by typing {} into the value input box.
 
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/send-packet3.png)
 
