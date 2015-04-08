@@ -64,6 +64,12 @@ The default value is set to _undefined_ and you can change it by clicking at the
 
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/send-packet3.png)
 
+When the packet is ready press the *Send* button and check out new packets displayed in the list.
+
+![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/send-packet4.png)
+
+The screenshot above shows that our test properties has been sent. You can also see the response from the debugger server.
+
 ## Registered Actors Inspection
 (in-progress)
 This feature allows inspecting registered actors on the debugger server.
