@@ -74,3 +74,5 @@ The screenshot above shows that our test properties has been sent. You can also 
 ## Registered Actors Inspection
 (in-progress)
 This feature allows inspecting registered actors on the debugger server.
+
+![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/actors-todo.png)
