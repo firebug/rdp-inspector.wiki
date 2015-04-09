@@ -2,7 +2,7 @@ RDP Inspector is a Firefox extension that intercepts [Remote Debugging Protocol]
 
 * The minimum required browser version is **Firefox 38**
 
-[Install](https://github.com/firebug/rdp-inspector/releases) latest RDP Inspector (beta)
+[Install](https://github.com/firebug/rdp-inspector/releases) latest RDP Inspector
 
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/chrome/skin/classic/shared/icon32.png)
 
