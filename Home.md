@@ -43,7 +43,7 @@ RDP Inspector allows to get summary data at any time. Pressing the **Summary** b
 
 ![](https://raw.githubusercontent.com/firebug/rdp-inspector/master/docs/images/summary.png)
 
-The screenshot above shows that 17 packets have been sent to the debugger server (total size 14,50 KB) and 20 packets have been received (total size 13,77 KB).
+The screenshot above shows that 72 packets have been sent to the debugger server (total size 19,63 KB) and 95 packets have been received (total size 60,53 KB).
 
 ## Search In Packet List
 Search in the packet list is also supported. Pressing the **Find** button in the toolbar opens standard browser search bar. See the following screenshot:
