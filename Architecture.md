@@ -2,11 +2,11 @@ This docs is describing internal RDP Inspector (RDPi) architecture.
 
 ## Architecture
 
-### Toolbox Overlay
-### Inspector Console
-### Start Button
-### Intercepting RDP
-### Intercepting WebSockets
+#### Toolbox Overlay
+#### Inspector Console
+#### Start Button
+#### Intercepting RDP
+#### Intercepting WebSockets
 
 TBD
 
