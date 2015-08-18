@@ -42,7 +42,8 @@ Here is an example scenario describing how RDPi is utilizing the platform API.
 
 * When a new Toolbox is opened by the user, RDPi handles `toolbox-created` event:
 ```
-const { gDevTools } = Cu.import("resource:///modules/devtools/gDevTools.jsm", {});
+const { gDevTools } =
+  Cu.import("resource:///modules/devtools/gDevTools.jsm", {});
 gDevTools.on("toolbox-created", onToolboxCreated);
 ```
 
