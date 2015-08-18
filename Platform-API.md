@@ -1,35 +1,35 @@
-RDP Inspector (RDPi) is intended to intercept [Remote Debugging Protocol](https://developer.mozilla.org/en-US/docs/Tools/Remote_Debugging) (RDP) and show all data sent and received. Implementation of this extension is based on platform API that allows to observe set of events and get all data sent through the wire. Let's see how these API are designed.
+RDP Inspector (RDPi) is intended to intercept [Remote Debugging Protocol](https://developer.mozilla.org/en-US/docs/Tools/Remote_Debugging) (RDP) and show all data sent and received. Implementation of this extension is based on platform API that allows observing set of events and get precise data sent through the wire. Let's see how these API are designed.
 
 ### Terminology
-RDP communication is based on simple packet exchange and this docs is using following terminology to describe the logic.
+RDP communication is based on simple packet exchange and this docs is using the following terminology to describe the logic.
 
-* Client - This is usually the front-end consumed by the user (e.g. the Toolbox in Firefox desktop browser).
-* Backend - The debuggee the client is connected to (can also be called the server).
-* Connection - Ensuring paring of the client and backend. It's responsible for data exchange. There can be more clients to one backend at the same time.
-* Packet - RDP communication is based on data messages called packets. The packet is the entity sent or received and responsible for carrying an optional payload.
+* Client - This object represents a client for the RDP server. This client provides the means to communicate with the server and exchange the packets required by the protocol in a traditional JavaScript API. 
+* Server - The debuggee (or the back-end) the client is connected to.
+* Connection - Pairing of the client and server. There can be more connections to the server at the same time.
+* Packet - RDP communication message unit. The packet is the entity sent or received and responsible for carrying an optional payload.
 
 ### Platform Support
 API for RDP monitoring has been introduced in Firefox 38 (see also [bug 1126274](https://bugzilla.mozilla.org/show_bug.cgi?id=1126274)).
 
-API goals:
+Goals:
 * Get list of existing connections
 * Track creation of new connections
 * Observe connection close
-* Intercept all sent/received packets for specific connection
-* Access full packet data (including the payload)
+* Intercept all sent/received data for specific connection
+* Access full packet data
 
-There are couple of event group.
+There are following events supported by the platform and fulfilling the goals.
 
 Global events, mostly used to track new connections.
 
 * `toolbox-created` - Emitted by global `gDevTools` object when a new Toolbox is opened. The event allows accessing the _client_ and consequently the _protocol_ object that fires other events related to packet exchange. Can be used to track connections created by the Toolbox.
 * `connect`- Emitted by _DebuggerClient_ object (not on the instance) when a new connection (instance) is about to be _connected_. This event can be used to track all created connections (created by Toolbox, WebIDE, or any other RDP client).
 
-Client events emitted by _DebuggerClient_. This object represents a client for the remote debugging protocol server. This client provides the means to communicate with the server and exchange the packets required by the protocol in a traditional JavaScript API.
-* `connected` - Emitted when connection with the server has been established (a _greeting_ packet from the server received). The traits object, as given in the root actor's greeting packet is available.
+Client events emitted by _DebuggerClient_. This object is the client for the remote debugging protocol server.
+* `connected` - Emitted when a connection with the server has been established (a _greeting_ packet from the server received). The traits object, as given in the root actor's greeting packet is available.
 * `closed` - Emitted when the underlying protocol stream is closed.
 
-Transport events emitted by a _transport_ object. This object handles data transfers between the debugger client and server. There are various implementations of this object depending on the specific connection (in-process, remote, etc.).
+Transport events emitted by a _transport_ object. This object handles data transfers between the debugger client and server. There are various implementations of this object depending on the specific connection (in-process, remote, etc.), but internal details are transparent to the event consumer.
 * `send` - Emitted when a new packet is about to send. _Packet_ object with full data is available. The packet is not transferred to the server at this moment yet.
 * `onPacket` - Emitted when we have received a complete packet from the server. _Packet_ object with full data is available.
 * `onBulkPacket` - Emitted when we have switched to bulk packet receiving mode (binary data). _Packet_ object contains additional API for binary transfer support.
