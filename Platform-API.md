@@ -40,17 +40,24 @@ Transport events emitted by a _transport_ object. This object handles data trans
 ### Example Scenario
 Here is an example scenario describing how RDPi is utilizing the platform API.
 
-* New Toolbox has been opened by the user. RDPi is handles `toolbox-created` event
+* When a new Toolbox is opened by the user, RDPi handles `toolbox-created` event:
+```
+const { gDevTools } = Cu.import("resource:///modules/devtools/gDevTools.jsm", {});
+gDevTools.on("toolbox-created", onToolboxCreated);
+```
+
 * RDPi access the _transport_ object as follows:
 ```
 this.toolbox.target.makeRemote();
 let client = this.toolbox.target.client;
 let transport = client._transport;
 ```
+
 * RDPi adds listeners for packet exchange and connection close:
 ```
 transport.on("send", this.send);
 transport.on("onPacket", this.onPacket);
 transport.on("onClosed", this.onClosed);
 ```
+
 * RDPi console window has been closed, all registered listeners must be removed.
