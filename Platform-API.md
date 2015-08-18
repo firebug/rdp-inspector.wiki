@@ -44,12 +44,12 @@ Here is an example scenario describing how RDPi is utilizing the platform API.
 ```
 const { gDevTools } =
   Cu.import("resource:///modules/devtools/gDevTools.jsm", {});
-gDevTools.on("toolbox-created", onToolboxCreated);
+gDevTools.on("toolbox-created", toolbox => { ... });
 ```
 
 * RDPi access the _transport_ object as follows:
 ```
-this.toolbox.target.makeRemote();
+toolbox.target.makeRemote();
 let client = this.toolbox.target.client;
 let transport = client._transport;
 ```
