@@ -2,6 +2,8 @@ This docs is describing internal RDP Inspector (RDPi) architecture.
 
 ## Architecture
 
+![RDP Inspector Architecture Diagram](https://raw.githubusercontent.com/wiki/firebug/rdp-inspector/images/RDPi-architecture-diagram.png)
+
 #### Toolbox Overlay
 
 The ToolboxOverlay is a component defined in the RDPi sources and registered (in the RDPi entry point) to the firebug.sdk ToolboxChrome component (imported from the firebug.sdk jpm dependency).
@@ -29,7 +31,9 @@ InspectorWindow is the components which:
 - forwards preference changes events and RDP packets exchanged on the monitored client transport to the **contentFrame**
 - inject firebug.sdk APIs (**Str**, **Options**, **Locale**, **Trace** and **TraceError**) in the **contentFrame** using a firebug.sdk helper (**Content.exportIntoScope**)
 
-TBD: inspector-service / inspector-actor / inspector-front (Actor pools and factories inspection)
+InspectorService is a singleton object, which is currently used only in the InspectorWindow to installs the InspectorActor in the target's *Remote Debugging Server*, as a new global and tab actor.
+
+InspectorWindow receives the related global and tab InspectorFront instances, thanks to these custom actors and fronts the InspectorWindow is able to get from the *Remote Debugging Server* some internal info about the available Actors pools and factories and route to the React-based UI for rendering.
 
 #### Start Button
 
