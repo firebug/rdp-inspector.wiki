@@ -21,6 +21,7 @@ List of existing bugzilla reports
   * Suggested API: <existing-ws-connection>.SetObserver(nsIWebsocketListener, nsIEventTarget);
   * [Comment #3](https://bugzilla.mozilla.org/show_bug.cgi?id=977858#c3) suggests that only a single observer will be supported. No way, there can be more extensions observing the WS connections.
 * [Bug 720176](https://bugzilla.mozilla.org/show_bug.cgi?id=720176) - WebConsole should be able to log WebSocket messages
+* [Bug 765651](https://bugzilla.mozilla.org/show_bug.cgi?id=765651) - WebSocket connections are listed with the "http:" protocol in the console.
 
 ### Articles
 * [Inspecting WebSocket Traffic with Chrome Developer Tools](http://blog.kaazing.com/2012/05/09/inspecting-websocket-traffic-with-chrome-developer-tools/)
