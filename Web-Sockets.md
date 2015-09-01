@@ -18,7 +18,9 @@ List of existing bugzilla reports
 * [Bug 927481](https://bugzilla.mozilla.org/show_bug.cgi?id=927481) - observe in-content WebSocket frames
 ** Request to observer WS frames. Observing messages doesn't seem to be enough (a message can span more frames).
 * [Bug 977858](https://bugzilla.mozilla.org/show_bug.cgi?id=977858) - Should be able to attach an nsiWebSocketListener to a web socket that's already open
-**
+** Suggested API: <existing-ws-connection>.SetObserver(nsIWebsocketListener, nsIEventTarget);
+** [Comment #3](https://bugzilla.mozilla.org/show_bug.cgi?id=977858#c3) suggests that only a single observer will be supported. No way, there can be more extensions observing the WS connections.
+* [Bug 720176](https://bugzilla.mozilla.org/show_bug.cgi?id=720176) - WebConsole should be able to log WebSocket messages
 
 ### Articles
 * [Inspecting WebSocket Traffic with Chrome Developer Tools](http://blog.kaazing.com/2012/05/09/inspecting-websocket-traffic-with-chrome-developer-tools/)
