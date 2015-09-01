@@ -36,10 +36,76 @@ List of existing bugzilla reports
 * Axel: [Bug 1197903](https://bugzilla.mozilla.org/show_bug.cgi?id=1197903) - Protocol independent payload parsing of websocket traffic
   * Basic JSON parser should be built-in
 
-
 ### Articles
 * [Inspecting WebSocket Traffic with Chrome Developer Tools](http://blog.kaazing.com/2012/05/09/inspecting-websocket-traffic-with-chrome-developer-tools/)
 
 ### Further Resources
 * https://etherpad.mozilla.org/extending-devtools
 
+### Collection of helpful features already used in the DevTools and what is missing
+
+#### how to detect new websocket connections?
+
+a debugger server client can subscribe on the webconsole actor the following RDP events: "networkEvent", "networkEventUpdate"
+(already used in the network monitor)
+
+We can already receive notification of the opened http request and recognize which ones are upgrades into websockets:
+
+```
+{
+  "from": "server1.conn5.child1/netEvent27",
+  "type": "networkEventUpdate",
+  "updateType": "responseStart",
+  "response": {
+    "httpVersion": "HTTP/1.1",
+    "remoteAddress": "174.129.224.73",
+    "remotePort": 443,
+    "status": "101",
+    "statusText": "Web Socket Protocol Handshake",
+    "headersSize": 423,
+    "discardResponseBody": true
+  }
+}
+```
+
+We can recognize the websocket protocol, extension and other info by requesting the connection headers like the network monitor already does:
+
+request:
+```
+{
+	"to": "server1.conn5.child1/netEvent27",
+  "type": "getResponseHeaders"
+}
+```
+
+reply:
+```
+{
+  "from": "server1.conn5.child1/netEvent27",
+  "headers": [ { "name": "...", "value": "..." }, ... ],
+  "headersSize": 423,
+  "rawHeaders": "HTTP/1.1 101 Web Socket Protocol..."
+}
+```
+
+### How to get the WebSocket instances from the inspected tab
+
+
+We can get the existent WebSocket objects in the page using the same feature used by webaudio or promise actors (and we can probably be notified from the debugger when a new WebSocket instance is created):
+
+```
+let dbg = this.parentActor.makeDebugger();
+dbg.addDebuggees();
+let obj = dbg.findObjects({class: "WebSocket" })[0];
+obj.unsafeDereference(); // returns the original websocket object
+```
+
+To monitor the exchanged messages with the same approach used in the WebAudio and WebGL devtools, we can probably use the CallWatcherActor to monitor the messages sent using the WebSocket "send" method, and register a listener to the DOM WebSocket object to monitor the messages received (and detect when the connection is closed).
+
+### What cannot be done and we probably want to
+
+how to retrieve the WebSocket instance related to the connection received in networkEvent/networkEventUpdate events?
+
+* how to correlate the object received by the network monitoring feature (which should be an object with the nsIChannel if I'm not wrong) and the WebSocket object which generated the request?
+
+* in alternative to the CallWatchActor, how about an interface, available only to the privileged code, which helps us to install our instrumentation event handlers (something like ws.QueryInterface(Ci.nsIWebSocketDevtoolMonitor)?)
