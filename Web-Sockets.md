@@ -12,7 +12,7 @@ Questions:
 ### Bugzilla
 List of existing bugzilla reports
 
-* Jeff: [Bug 885508](https://bugzilla.mozilla.org/show_bug.cgi?id=885508) - Allow developers to inspect websocket connections
+* Jeff: (meta) [Bug 885508](https://bugzilla.mozilla.org/show_bug.cgi?id=885508) - Allow developers to inspect websocket connections
   * Patch monkey patching WebSocket JS API availble, but it's dead end, platform API needed
   * [Comment #28](https://bugzilla.mozilla.org/show_bug.cgi?id=885508#c28), great WS background introduction
 * Jeff: [Bug 927481](https://bugzilla.mozilla.org/show_bug.cgi?id=927481) - observe in-content WebSocket frames
