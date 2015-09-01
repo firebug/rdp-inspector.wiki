@@ -8,3 +8,8 @@ List of existing bugzilla reports
 ** [Comment #28](https://bugzilla.mozilla.org/show_bug.cgi?id=885508#c28), great WS background introduction
 * [Bug 927481](https://bugzilla.mozilla.org/show_bug.cgi?id=927481) - observe in-content WebSocket frames
 ** Request to observer WS frames. Observing messages doesn't seem to be enough (a message can span more frames).
+* [Bug 977858](https://bugzilla.mozilla.org/show_bug.cgi?id=977858) - Should be able to attach an nsiWebSocketListener to a web socket that's already open
+**
+
+### Articles
+* [Inspecting WebSocket Traffic with Chrome Developer Tools](http://blog.kaazing.com/2012/05/09/inspecting-websocket-traffic-with-chrome-developer-tools/)
