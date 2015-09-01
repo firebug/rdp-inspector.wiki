@@ -22,6 +22,15 @@ List of existing bugzilla reports
   * [Comment #3](https://bugzilla.mozilla.org/show_bug.cgi?id=977858#c3) suggests that only a single observer will be supported. No way, there can be more extensions observing the WS connections.
 * [Bug 720176](https://bugzilla.mozilla.org/show_bug.cgi?id=720176) - WebConsole should be able to log WebSocket messages
 * [Bug 765651](https://bugzilla.mozilla.org/show_bug.cgi?id=765651) - WebSocket connections are listed with the "http:" protocol in the console.
+* Jim: [Bug 1103189](https://bugzilla.mozilla.org/show_bug.cgi?id=1103189) - WebSockets should allow developer tools code to observe socket activity
+  * This is very much like bug 977858, although that suggests a very different approach.
+  * Mentored by Jim, but doesn't seem to be finished
+* Jim: [Bug 1103257](https://bugzilla.mozilla.org/show_bug.cgi?id=1103257) - The Firefox Devtools need a WebSockets inspector panel
+  * Suggesting a new WS panel, but original idea was to put WS into Network panel, but a comment in bug 885508 says that Network panel isn't suitable.
+* Jim: [Bug 1103263](https://bugzilla.mozilla.org/show_bug.cgi?id=1103263) - The DevTools needs WebSocket Manager and Inspector actors.
+  * Suggested new RDP protocol [packet types](https://bug1103263.bmoattachments.org/attachment.cgi?id=8527081) (the architecture: Panel <--> Actors <--> Web Socket Objects)
+
+
 
 ### Articles
 * [Inspecting WebSocket Traffic with Chrome Developer Tools](http://blog.kaazing.com/2012/05/09/inspecting-websocket-traffic-with-chrome-developer-tools/)
