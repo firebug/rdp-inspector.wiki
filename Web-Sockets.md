@@ -12,12 +12,12 @@ Questions:
 ### Bugzilla
 List of existing bugzilla reports
 
-* [Bug 885508](https://bugzilla.mozilla.org/show_bug.cgi?id=885508) - Allow developers to inspect websocket connections
+* Jeff: [Bug 885508](https://bugzilla.mozilla.org/show_bug.cgi?id=885508) - Allow developers to inspect websocket connections
   * Patch monkey patching WebSocket JS API availble, but it's dead end, platform API needed
   * [Comment #28](https://bugzilla.mozilla.org/show_bug.cgi?id=885508#c28), great WS background introduction
-* [Bug 927481](https://bugzilla.mozilla.org/show_bug.cgi?id=927481) - observe in-content WebSocket frames
+* Jeff: [Bug 927481](https://bugzilla.mozilla.org/show_bug.cgi?id=927481) - observe in-content WebSocket frames
   * Request to observer WS frames. Observing messages doesn't seem to be enough (a message can span more frames).
-* [Bug 977858](https://bugzilla.mozilla.org/show_bug.cgi?id=977858) - Should be able to attach an nsiWebSocketListener to a web socket that's already open
+* Nick: [Bug 977858](https://bugzilla.mozilla.org/show_bug.cgi?id=977858) - Should be able to attach an nsiWebSocketListener to a web socket that's already open
   * Suggested API: <existing-ws-connection>.SetObserver(nsIWebsocketListener, nsIEventTarget);
   * [Comment #3](https://bugzilla.mozilla.org/show_bug.cgi?id=977858#c3) suggests that only a single observer will be supported. No way, there can be more extensions observing the WS connections.
 * [Bug 720176](https://bugzilla.mozilla.org/show_bug.cgi?id=720176) - WebConsole should be able to log WebSocket messages
@@ -29,7 +29,11 @@ List of existing bugzilla reports
   * Suggesting a new WS panel, but original idea was to put WS into Network panel, but a comment in bug 885508 says that Network panel isn't suitable.
 * Jim: [Bug 1103263](https://bugzilla.mozilla.org/show_bug.cgi?id=1103263) - The DevTools needs WebSocket Manager and Inspector actors.
   * Suggested new RDP protocol [packet types](https://bug1103263.bmoattachments.org/attachment.cgi?id=8527081) (the architecture: Panel <--> Actors <--> Web Socket Objects)
-
+* Axel: [Bug 1197900](https://bugzilla.mozilla.org/show_bug.cgi?id=1197900) - Protocol handlers for protocol upgraded websocket connections
+  * It should be possible to register specific protocol parsers (e.g. socket.io)
+  * All protocol identifiers are necessarily registered with [iana registration](http://www.iana.org/assignments/websocket/websocket.xml) for websocket protocols.
+* Axel: [Bug 1197903](https://bugzilla.mozilla.org/show_bug.cgi?id=1197903) - Protocol independent payload parsing of websocket traffic
+  * Basic JSON parser should be built-in
 
 
 ### Articles
