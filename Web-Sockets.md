@@ -1,5 +1,14 @@
 This page serves as a central place for collecting information about required WebSocket platform API. The goal is extending RDP inspector to track also WebSocket connections and data sent over it.
 
+### Requirements
+* Get list of existing WS connections (we need to filter per tab)
+* Track opening and closing of WS connections (we need to filter per tab)
+* Intercept all sent/received frames for specific connection
+* Access full frame data (both frame meta data as well as the payload)
+
+Questions:
+* Why tracking messages isn't enough?
+
 ### Bugzilla
 List of existing bugzilla reports
 
@@ -13,3 +22,7 @@ List of existing bugzilla reports
 
 ### Articles
 * [Inspecting WebSocket Traffic with Chrome Developer Tools](http://blog.kaazing.com/2012/05/09/inspecting-websocket-traffic-with-chrome-developer-tools/)
+
+### Further Resources
+* https://etherpad.mozilla.org/extending-devtools
+
