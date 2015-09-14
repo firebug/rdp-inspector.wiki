@@ -6,8 +6,7 @@ This page serves as a central place for collecting information about required We
 * Intercept all sent/received frames for specific connection
 * Access full frame data (both frame meta data as well as the payload)
 
-Questions:
-* Why tracking messages isn't enough?
+User stories: https://etherpad.mozilla.org/Websocket
 
 ### Bugzilla
 List of existing bugzilla reports
