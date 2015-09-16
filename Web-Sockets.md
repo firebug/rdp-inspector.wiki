@@ -34,6 +34,10 @@ List of existing bugzilla reports
   * All protocol identifiers are necessarily registered with [iana registration](http://www.iana.org/assignments/websocket/websocket.xml) for websocket protocols.
 * Axel: [Bug 1197903](https://bugzilla.mozilla.org/show_bug.cgi?id=1197903) - Protocol independent payload parsing of websocket traffic
   * Basic JSON parser should be built-in
+* Axel: [Bug 1203827](https://bugzilla.mozilla.org/show_bug.cgi?id=1203827) WS Connections per tab Discovery API for Devtools
+* Axel: [Bug 1203308](https://bugzilla.mozilla.org/show_bug.cgi?id=1203308) US: websocket connections discovery across a tab
+* Axel: [Bug 1197900](https://bugzilla.mozilla.org/show_bug.cgi?id=1197900) Protocol parsers for protocol upgraded websocket connections
+* [Bug 1103189](https://bugzilla.mozilla.org/show_bug.cgi?id=1103189) WebSockets should allow developer tools code to observe socket activity
 
 ### Articles
 * [Inspecting WebSocket Traffic with Chrome Developer Tools](http://blog.kaazing.com/2012/05/09/inspecting-websocket-traffic-with-chrome-developer-tools/)
